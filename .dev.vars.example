@@ -1,0 +1,18 @@
+# Local settings for `npm run dev` (Cloudflare's runtime reads .dev.vars).
+# Copy this file to .dev.vars; it is ignored by git.
+
+# Signs the session cookie: any 32 or more random characters.
+# Generate one with: openssl rand -base64 48
+SESSION_SECRET=dev-only-secret-change-me-0123456789abcdef
+
+# A one-click sign-in without a Google project. Never set this in production.
+DEMO_LOGIN=true
+
+# "Sign in with Google": create an OAuth client (type "Web application") at
+# https://console.cloud.google.com/apis/credentials with the redirect URI
+# http://localhost:5173/auth/google/callback
+#GOOGLE_CLIENT_ID=
+#GOOGLE_CLIENT_SECRET=
+
+# Who may sign in with Google: addresses, @domains, or * for anyone.
+#ALLOWED_EMAILS=you@example.com,@your-company.com

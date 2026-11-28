@@ -1,0 +1,9 @@
+# `docker compose up --build` runs the standalone server on http://localhost:8080
+# with the settings in .env (copy .env.example).
+services:
+  web:
+    build: .
+    ports:
+      - '8080:8080'
+    env_file: .env
+    restart: unless-stopped
